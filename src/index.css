@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.hero-bg {
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.8) 100%), url('/images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.netflix-input {
+  @apply bg-black bg-opacity-70 border border-gray-500 rounded px-4 py-3 text-white placeholder-gray-400 focus:outline-none focus:border-white;
+}
+
+.netflix-button {
+  @apply bg-netflix-red hover:bg-netflix-red-dark text-white font-semibold px-6 py-3 rounded transition-colors duration-200;
+}
+
+.faq-item {
+  @apply bg-netflix-gray-medium hover:bg-gray-600 transition-colors duration-200;
+}
+
+.trending-card {
+  @apply relative overflow-hidden rounded-lg transition-transform duration-300 hover:scale-105;
+}
+
+.trending-number {
+  @apply absolute -bottom-2 -left-2 text-8xl font-black text-white stroke-2 stroke-gray-800;
+  -webkit-text-stroke: 2px #1f2937;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+@media (max-width: 768px) {
+  .trending-number {
+    @apply text-6xl -bottom-1 -left-1;
+  }
+}
